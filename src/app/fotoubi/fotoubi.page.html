@@ -1,0 +1,29 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Foto con Ubicación</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <!-- Botón para abrir la cámara -->
+  <ion-button expand="block" color="secondary" (click)="abrirCamara()">
+    Tomar Foto
+  </ion-button>
+
+  <!-- Foto tomada -->
+  <div *ngIf="foto" class="foto-container">
+    <h3>Foto tomada:</h3>
+    <img [src]="foto" alt="Foto tomada" />
+  </div>
+
+  <!-- Ubicación -->
+  <div *ngIf="ubicacion" class="ubicacion-container">
+    <h3>Ubicación actual:</h3>
+    <p>{{ ubicacion }}</p>
+    <a *ngIf="linkMaps" [href]="linkMaps" target="_blank">
+      Ver en Google Maps
+    </a>
+  </div>
+
+</ion-content>

@@ -1,0 +1,7 @@
+{
+  "name": "MiAppFotoubi",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
